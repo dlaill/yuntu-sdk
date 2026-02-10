@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "jiuyuntu",
   "version": "1.0.1",
   "description": "帮助开发者更加方便的使用九云图API",
@@ -14,7 +14,7 @@
   "license": "ISC",
   "dependencies": {
     "ali-oss": "^6.5.1",
-    "axios": "^0.19.2",
+    "axios": "^1.13.5",
     "fs": "0.0.1-security"
   }
 }
